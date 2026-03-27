@@ -1,0 +1,63 @@
+keita@imaimiyukis-MacBook-Air ~ % cd /Users/keita/Desktop/samurai_kadaimatome/git_challenge
+keita@imaimiyukis-MacBook-Air git_challenge % touch hello_world.txt
+keita@imaimiyukis-MacBook-Air git_challenge % git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/keita/Desktop/samurai_kadaimatome/git_challenge/.git/
+keita@imaimiyukis-MacBook-Air git_challenge % git add .
+keita@imaimiyukis-MacBook-Air git_challenge % git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   hello_world.txt
+
+keita@imaimiyukis-MacBook-Air git_challenge % git commit -m "hello_wolld.txtを追加"
+[master (root-commit) d0142c8] hello_wolld.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+keita@imaimiyukis-MacBook-Air git_challenge % git status
+On branch master
+nothing to commit, working tree clean
+keita@imaimiyukis-MacBook-Air git_challenge % git add .
+keita@imaimiyukis-MacBook-Air git_challenge % git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   hello_world.txt
+
+keita@imaimiyukis-MacBook-Air git_challenge % git commit -m "日本語訳を追記"
+[master a56f482] 日本語訳を追記
+ 1 file changed, 1 insertion(+)
+keita@imaimiyukis-MacBook-Air git_challenge % git status
+On branch master
+nothing to commit, working tree clean
+keita@imaimiyukis-MacBook-Air git_challenge % git log
+commit a56f482d262dcdba5ed2c5b96ba7ef576c049deb (HEAD -> master)
+Author: imai-samurai <tomatov2222@gmail.com>
+Date:   Fri Mar 27 17:31:09 2026 +0900
+
+    日本語訳を追記
+
+commit d0142c8fd68d24485acf63800439cce20c35a325
+Author: imai-samurai <tomatov2222@gmail.com>
+Date:   Fri Mar 27 17:28:42 2026 +0900
+
+    hello_wolld.txtを追加
+keita@imaimiyukis-MacBook-Air git_challenge % git log --oneline
+a56f482 (HEAD -> master) 日本語訳を追記
+d0142c8 hello_wolld.txtを追加
+keita@imaimiyukis-MacBook-Air git_challenge % 
